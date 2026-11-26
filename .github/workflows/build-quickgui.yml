@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-22.04
     steps:
       - name: "Checkout 🥡"
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: "Install Flutter 🦋"
         uses: subosito/flutter-action@v2
         with:
@@ -46,7 +46,7 @@ jobs:
       - name: Show artifacts 👀
         run: tree build/linux/x64/release/bundle
       - name: Upload artifacts ⤴️
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: Quickgui-${{github.run_number}}-linux-x64
           path: build/linux/x64/release/bundle
@@ -56,7 +56,7 @@ jobs:
     runs-on: ubuntu-22.04
     steps:
       - name: "Checkout 🥡"
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: "Install Flutter 🦋"
         uses: subosito/flutter-action@v2
         with:
@@ -74,7 +74,7 @@ jobs:
       - name: Build artifacts 🏗️
         run: flutter build linux --release
       - name: "Import gpg key 🔑"
-        uses: crazy-max/ghaction-import-gpg@v6
+        uses: crazy-max/ghaction-import-gpg@v7
         with:
           gpg_private_key: ${{ secrets.PPA_GPG_PRIVATE_KEY }}
           passphrase: ${{ secrets.PPA_GPG_PASSPHRASE }}
@@ -118,11 +118,11 @@ jobs:
       contents: "read"
     steps:
       - name: "Checkout 🥡"
-        uses: "actions/checkout@v4"
+        uses: "actions/checkout@v7"
       - name: "Install Nix ❄️"
-        uses: "DeterminateSystems/nix-installer-action@v17"
+        uses: "DeterminateSystems/nix-installer-action@v23"
       - name: "Enable Magic Nix Cache 🪄"
-        uses: "DeterminateSystems/magic-nix-cache-action@v9"
+        uses: "DeterminateSystems/magic-nix-cache-action@v15"
       - name: "Build with Nix ❄️"
         run: |
           nix build .#quickgui
