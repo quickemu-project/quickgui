@@ -102,11 +102,18 @@ To compile Quickgui yourself on Linux:
 * `flutter config --enable-linux-desktop`
 * `flutter build linux --release`
 
-The compiled binary is in `build/linux/x64/release/bundle/quickgui`.
+On x64 hosts, the compiled binary is in `build/linux/x64/release/bundle/quickgui`.
+On arm64 hosts, it is in `build/linux/arm64/release/bundle/quickgui`.
 You can run it with:
 
 ```shell
 ./build/linux/x64/release/bundle/quickgui
+```
+
+Or on arm64:
+
+```shell
+./build/linux/arm64/release/bundle/quickgui
 ```
 
 ## macOS
@@ -128,7 +135,7 @@ You can run it with:
 open ./build/macos/Build/Products/Release/quickgui.app
 ```
 
-To install it in `/Applications`, copy the bundle there:
+To install it in `/Applications` (requires write access to `/Applications`; users without write access can run the bundle directly with the `open` command above), copy the bundle there:
 
 ```shell
 cp -R ./build/macos/Build/Products/Release/quickgui.app /Applications/
