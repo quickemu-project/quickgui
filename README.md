@@ -91,7 +91,9 @@ The AppImage should work on most Linux distributions.
 
 # Compile
 
-To compile the Quickgui yourself:
+## Linux
+
+To compile Quickgui yourself on Linux:
 
 * [Install Flutter](https://docs.flutter.dev/get-started/install/linux/desktop)
 * `git clone https://github.com/quickemu-project/quickgui.git`
@@ -100,9 +102,24 @@ To compile the Quickgui yourself:
 * `flutter config --enable-linux-desktop`
 * `flutter build linux --release`
 
-## Macos
-This requires flutter to be installed as well as xcode development for macos nad cocoapods.
-It will install quickgui app in the applications and after running the command below you should be able to search for it through spotlight
+On x64 hosts, the compiled binary is in `build/linux/x64/release/bundle/quickgui`.
+On arm64 hosts, it is in `build/linux/arm64/release/bundle/quickgui`.
+You can run it with:
+
+```shell
+./build/linux/x64/release/bundle/quickgui
+```
+
+Or on arm64:
+
+```shell
+./build/linux/arm64/release/bundle/quickgui
+```
+
+## macOS
+
+Compiling on macOS requires Flutter, Xcode with macOS development support, and CocoaPods.
+
 ```bash
 git clone https://github.com/quickemu-project/quickgui.git
 cd quickgui
@@ -111,11 +128,17 @@ flutter config --enable-macos-desktop
 flutter build macos --release
 ```
 
-The compiled binary will be in `build/linux/x64/release/bundle/quickgui`.
+The compiled application is in `build/macos/Build/Products/Release/quickgui.app`.
 You can run it with:
 
 ```shell
-./build/linux/x64/release/bundle/quickgui
+open ./build/macos/Build/Products/Release/quickgui.app
+```
+
+To install it in `/Applications` (requires write access to `/Applications`; users without write access can run the bundle directly with the `open` command above), copy the bundle there:
+
+```shell
+cp -R ./build/macos/Build/Products/Release/quickgui.app /Applications/
 ```
 
 # Usage
