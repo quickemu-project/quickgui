@@ -30,12 +30,12 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795502373,
-        "narHash": "sha256-CiSQ3/bsP5gXG2SQzOgwhqwl9MkBRhQQqJd3YmpaYL4=",
-        "rev": "5b31ff946309736077f0c4ee23bb85d0a0a1c181",
-        "revCount": 1019488,
+        "lastModified": 1797089183,
+        "narHash": "sha256-8pBgmprtVWV3hA7J31K7NwHl9W8G9B27mjrBEAHa/yM=",
+        "rev": "ff8c1669a92f2e940794464130164ea73ed8c9a6",
+        "revCount": 1131858,
         "type": "tarball",
-        "url": "https://api.flakehub.com/f/pinned/NixOS/nixpkgs/0.2605.1019488%2Brev-5b31ff946309736077f0c4ee23bb85d0a0a1c181/01a220a8-803b-7241-9067-cd820ec3e3cb/source.tar.gz"
+        "url": "https://api.flakehub.com/f/pinned/NixOS/nixpkgs/0.2611.1131858%2Brev-ff8c1669a92f2e940794464130164ea73ed8c9a6/01a26de8-fb52-7982-9f0e-6ca73a2c97ad/source.tar.gz"
       },
       "original": {
         "type": "tarball",
