@@ -164,3 +164,72 @@ msgstr "Estás a punto de cerrar la máquina virtual {0}"
 #, fuzzy
 msgid "Language"
 msgstr "Lenguaje"
+
+msgid "Download cancelled"
+msgstr "Descarga cancelada"
+
+msgid "Download of {0} has been cancelled."
+msgstr "Se ha cancelado la descarga de {0}."
+
+msgid "Directory where the machines are stored"
+msgstr "Directorio donde se almacenan las máquinas"
+
+msgid "Search version"
+msgstr "Buscar versión"
+
+msgid "quickemu was not found in your PATH"
+msgstr "No se encontró quickemu en tu PATH"
+
+msgid "Please install it and try again."
+msgstr "Instálalo e inténtalo de nuevo."
+
+msgid "See"
+msgstr "Consulta"
+
+msgid "for more information"
+msgstr "para más información"
+
+msgid "Delete {0}"
+msgstr "Eliminar {0}"
+
+msgid "You are about to delete {0}. This cannot be undone. Would you like to delete the disk image but keep the configuration, or delete the whole VM?"
+msgstr "Estás a punto de eliminar {0}. Esta acción no se puede deshacer. ¿Quieres eliminar la imagen de disco pero conservar la configuración, o eliminar la máquina virtual completa?"
+
+msgid "Delete disk image"
+msgstr "Eliminar imagen de disco"
+
+msgid "Delete whole VM"
+msgstr "Eliminar máquina virtual completa"
+
+msgid "Connect display with SPICE"
+msgstr "Conectar la pantalla con SPICE"
+
+msgid "SPICE client not found"
+msgstr "No se encontró el cliente SPICE"
+
+msgid "Connect with SSH"
+msgstr "Conectar por SSH"
+
+msgid "SSH server not detected on guest"
+msgstr "No se detectó un servidor SSH en el invitado"
+
+msgid "Launch SSH connection to {0}"
+msgstr "Iniciar conexión SSH con {0}"
+
+msgid "SSH username"
+msgstr "Nombre de usuario SSH"
+
+msgid "Connect"
+msgstr "Conectar"
+
+msgid "Loading available downloads"
+msgstr "Cargando descargas disponibles"
+
+msgid "Powered by"
+msgstr "Con la tecnología de"
+
+msgid "Error"
+msgstr "Error"
+
+msgid "Could not write to the working directory. Please check the permissions."
+msgstr "No se pudo escribir en el directorio de trabajo. Comprueba los permisos."
