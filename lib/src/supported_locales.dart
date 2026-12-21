@@ -17,6 +17,7 @@
  * and thus will show up in english.
  */
 final supportedLocales = [
+  'ar',
   'cs_CZ',
   //'cy',
   'de',

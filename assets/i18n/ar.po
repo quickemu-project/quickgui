@@ -1,0 +1,198 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: quickgui\n"
+"POT-Creation-Date: 2021-09-29 09:59+0200\n"
+"PO-Revision-Date: 2026-12-21 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+
+msgid "Quickgui : a Flutter frontend for Quickget and Quickemu"
+msgstr "Quickgui : واجهة Flutter لأداتي Quickget وQuickemu"
+
+msgid "Main menu"
+msgstr "القائمة الرئيسية"
+
+msgid "Use dark mode"
+msgstr "استخدام الوضع الداكن"
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "Click to use SPICE display"
+msgstr "انقر لاستخدام شاشة SPICE"
+
+msgid "Create new machines"
+msgstr "إنشاء أجهزة جديدة"
+
+msgid "Dismiss"
+msgstr "إغلاق"
+
+msgid "Done !"
+msgstr "تم!"
+
+msgid "Download"
+msgstr "تنزيل"
+
+msgid "Download finished."
+msgstr "اكتمل التنزيل."
+
+msgid "Downloader"
+msgstr "المُنزِّل"
+
+msgid "Downloading (no progress available)..."
+msgstr "جارٍ التنزيل (التقدم غير متاح)..."
+
+msgid "Downloading... {0}%"
+msgstr "جارٍ التنزيل... {0}%"
+
+msgid "Downloading {0}"
+msgstr "جارٍ تنزيل {0}"
+
+msgid "Download cancelled"
+msgstr "أُلغي التنزيل"
+
+msgid "Download complete"
+msgstr "اكتمل التنزيل"
+
+msgid "Download of {0} has completed."
+msgstr "اكتمل تنزيل {0}."
+
+msgid "Download of {0} has been cancelled."
+msgstr "أُلغي تنزيل {0}."
+
+msgid "Manage existing machines"
+msgstr "إدارة الأجهزة الموجودة"
+
+msgid "Manager"
+msgstr "المدير"
+
+msgid "{0} Mbs downloaded"
+msgstr "تم تنزيل {0} ميغابت"
+
+msgid "Now run {0} to start the VM"
+msgstr "شغّل {0} الآن لبدء الجهاز الافتراضي"
+
+msgid "OK"
+msgstr "موافق"
+
+msgid "Operating system"
+msgstr "نظام التشغيل"
+
+msgid "Search operating system"
+msgstr "البحث عن نظام تشغيل"
+
+msgid "Search option"
+msgstr "البحث عن خيار"
+
+msgid "Select operating system"
+msgstr "اختيار نظام التشغيل"
+
+msgid "Select option"
+msgstr "اختيار خيار"
+
+msgid "Select version for {0}"
+msgstr "اختيار إصدار {0}"
+
+msgid "Select..."
+msgstr "اختيار..."
+
+msgid "SPICE port"
+msgstr "منفذ SPICE"
+
+msgid "SSH port"
+msgstr "منفذ SSH"
+
+msgid "Stop The Virtual Machine?"
+msgstr "إيقاف الجهاز الافتراضي؟"
+
+msgid "Target folder : {0}"
+msgstr "المجلد الهدف : {0}"
+
+msgid "Use SPICE display"
+msgstr "استخدام شاشة SPICE"
+
+msgid "Using SPICE display"
+msgstr "يتم استخدام شاشة SPICE"
+
+msgid "Version"
+msgstr "الإصدار"
+
+msgid "Waiting for download to start"
+msgstr "في انتظار بدء التنزيل"
+
+msgid "You are about to terminate the virtual machine {0}"
+msgstr "أنت على وشك إنهاء الجهاز الافتراضي {0}"
+
+msgid "Language"
+msgstr "اللغة"
+
+msgid "Directory where the machines are stored"
+msgstr "المجلد الذي تُخزَّن فيه الأجهزة"
+
+msgid "Search version"
+msgstr "البحث عن إصدار"
+
+msgid "quickemu was not found in your PATH"
+msgstr "لم يتم العثور على quickemu في PATH"
+
+msgid "Please install it and try again."
+msgstr "يرجى تثبيته ثم المحاولة مرة أخرى."
+
+# The complete sentence is "See github.com/quickemu-project/quickemu for more information"
+msgid "See"
+msgstr "راجع"
+
+# The complete sentence is "See github.com/quickemu-project/quickemu for more information"
+msgid "for more information"
+msgstr "لمزيد من المعلومات"
+
+msgid "Delete {0}"
+msgstr "حذف {0}"
+
+msgid "You are about to delete {0}. This cannot be undone. Would you like to delete the disk image but keep the configuration, or delete the whole VM?"
+msgstr "أنت على وشك حذف {0}. لا يمكن التراجع عن هذا الإجراء. هل تريد حذف صورة القرص مع الإبقاء على الإعدادات، أم حذف الجهاز الافتراضي بالكامل؟"
+
+msgid "Delete disk image"
+msgstr "حذف صورة القرص"
+
+msgid "Delete whole VM"
+msgstr "حذف الجهاز الافتراضي بالكامل"
+
+msgid "Connect display with SPICE"
+msgstr "توصيل الشاشة عبر SPICE"
+
+msgid "SPICE client not found"
+msgstr "لم يتم العثور على عميل SPICE"
+
+msgid "Connect with SSH"
+msgstr "الاتصال عبر SSH"
+
+msgid "SSH server not detected on guest"
+msgstr "لم يتم اكتشاف خادم SSH على الجهاز الضيف"
+
+msgid "Launch SSH connection to {0}"
+msgstr "بدء اتصال SSH بـ {0}"
+
+msgid "SSH username"
+msgstr "اسم مستخدم SSH"
+
+# Connect to the VM via SSH
+msgid "Connect"
+msgstr "اتصال"
+
+msgid "Error"
+msgstr "خطأ"
+
+msgid "Could not write to the working directory. Please check the permissions."
+msgstr "تعذّرت الكتابة في مجلد العمل. يرجى التحقق من الأذونات."
+
+msgid "Loading available downloads"
+msgstr "جارٍ تحميل التنزيلات المتاحة"
+
+msgid "Powered by"
+msgstr "بدعم من"
