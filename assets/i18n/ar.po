@@ -72,7 +72,7 @@ msgid "Manager"
 msgstr "المدير"
 
 msgid "{0} Mbs downloaded"
-msgstr "تم تنزيل {0} ميغابت"
+msgstr "تم تنزيل {0} ميغابايت"
 
 msgid "Now run {0} to start the VM"
 msgstr "شغّل {0} الآن لبدء الجهاز الافتراضي"
