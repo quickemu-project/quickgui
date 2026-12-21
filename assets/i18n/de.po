@@ -127,3 +127,75 @@ msgstr "Warten auf den Beginn des Downloads"
 
 msgid "You are about to terminate the virtual machine {0}"
 msgstr "Sie sind dabei, die virtuelle Maschine {0} zu beenden"
+
+msgid "Download of {0} has been cancelled."
+msgstr "Der Download von {0} wurde abgebrochen."
+
+msgid "Language"
+msgstr "Sprache"
+
+msgid "Directory where the machines are stored"
+msgstr "Verzeichnis, in dem die virtuellen Maschinen gespeichert werden"
+
+msgid "Search version"
+msgstr "Version suchen"
+
+msgid "quickemu was not found in your PATH"
+msgstr "quickemu wurde in Ihrem PATH nicht gefunden"
+
+msgid "Please install it and try again."
+msgstr "Bitte installieren Sie es und versuchen Sie es erneut."
+
+# The complete sentence is "See github.com/quickemu-project/quickemu for more information"
+msgid "See"
+msgstr "Siehe"
+
+# The complete sentence is "See github.com/quickemu-project/quickemu for more information"
+msgid "for more information"
+msgstr "für weitere Informationen"
+
+msgid "Delete {0}"
+msgstr "{0} löschen"
+
+msgid "You are about to delete {0}. This cannot be undone. Would you like to delete the disk image but keep the configuration, or delete the whole VM?"
+msgstr "Sie sind dabei, {0} zu löschen. Dies kann nicht rückgängig gemacht werden. Möchten Sie nur das Festplattenabbild löschen und die Konfiguration behalten oder die gesamte virtuelle Maschine löschen?"
+
+msgid "Delete disk image"
+msgstr "Festplattenabbild löschen"
+
+msgid "Delete whole VM"
+msgstr "Gesamte virtuelle Maschine löschen"
+
+msgid "Connect display with SPICE"
+msgstr "Anzeige per SPICE verbinden"
+
+msgid "SPICE client not found"
+msgstr "SPICE-Client nicht gefunden"
+
+msgid "Connect with SSH"
+msgstr "Per SSH verbinden"
+
+msgid "SSH server not detected on guest"
+msgstr "Kein SSH-Server auf dem Gast erkannt"
+
+msgid "Launch SSH connection to {0}"
+msgstr "SSH-Verbindung zu {0} starten"
+
+msgid "SSH username"
+msgstr "SSH-Benutzername"
+
+# Connect to the VM via SSH
+msgid "Connect"
+msgstr "Verbinden"
+
+msgid "Error"
+msgstr "Fehler"
+
+msgid "Could not write to the working directory. Please check the permissions."
+msgstr "Im Arbeitsverzeichnis konnte nicht geschrieben werden. Bitte überprüfen Sie die Berechtigungen."
+
+msgid "Loading available downloads"
+msgstr "Verfügbare Downloads werden geladen"
+
+msgid "Powered by"
+msgstr "Unterstützt von"
