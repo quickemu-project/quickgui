@@ -77,7 +77,7 @@ class _DownloaderState extends State<Downloader> {
                 : context.t('Download complete'),
             body: _cancelled
                 ? context.t(
-                    'Download of {0} has been canceled.',
+                    'Download of {0} has been cancelled.',
                     args: [widget.operatingSystem.name],
                   )
                 : context.t(
